@@ -1,0 +1,504 @@
+╭─────────┬─────────────────────────────────────────────────────┬─────────╮
+│ TrackId │                        Name                         │ AlbumId │
+╞═════════╪═════════════════════════════════════════════════════╪═════════╡
+│       1 │ For Those About To Rock (We Salute You)             │       1 │
+│       6 │ Put The Finger On You                               │       1 │
+│       7 │ Let's Get It Up                                     │       1 │
+│       8 │ Inject The Venom                                    │       1 │
+│       9 │ Snowballed                                          │       1 │
+│      10 │ Evil Walks                                          │       1 │
+│      11 │ C.O.D.                                              │       1 │
+│      12 │ Breaking The Rules                                  │       1 │
+│      13 │ Night Of The Long Knives                            │       1 │
+'│      14 │ Spellbound                                          │       1 │
+│      15 │ Go Down                                             │       4 │
+│      16 │ Dog Eat Dog                                         │       4 │
+│      17 │ Let There Be Rock                                   │       4 │
+│      18 │ Bad Boy Boogie                                      │       4 │
+│      19 │ Problem Child                                       │       4 │
+│      20 │ Overdose                                            │       4 │
+│      21 │ Hell Ain't A Bad Place To Be                        │       4 │
+│      22 │ Whole Lotta Rosie                                   │       4 │
+│       2 │ Balls to the Wall                                   │       2 │
+│       3 │ Fast As a Shark                                     │       3 │
+│       4 │ Restless and Wild                                   │       3 │
+│       5 │ Princess of the Dawn                                │       3 │
+│      23 │ Walk On Water                                       │       5 │
+│      24 │ Love In An Elevator                                 │       5 │
+│      25 │ Rag Doll                                            │       5 │
+│      26 │ What It Takes                                       │       5 │
+│      27 │ Dude (Looks Like A Lady)                            │       5 │
+│      28 │ Janie's Got A Gun                                   │       5 │
+│      29 │ 'Cryin'''                                           │       5 │
+│      30 │ Amazing                                             │       5 │
+│      31 │ Blind Man                                           │       5 │
+│      32 │ Deuces Are Wild                                     │       5 │
+│      33 │ The Other Side                                      │       5 │
+│      34 │ Crazy                                               │       5 │
+│      35 │ Eat The Rich                                        │       5 │
+│      36 │ Angel                                               │       5 │
+│      37 │ Livin' On The Edge                                  │       5 │
+│      38 │ All I Really Want                                   │       6 │
+│      39 │ You Oughta Know                                     │       6 │
+│      40 │ Perfect                                             │       6 │
+│      41 │ Hand In My Pocket                                   │       6 │
+│      42 │ Right Through You                                   │       6 │
+│      43 │ Forgiven                                            │       6 │
+│      44 │ You Learn                                           │       6 │
+│      45 │ Head Over Feet                                      │       6 │
+│      46 │ Mary Jane                                           │       6 │
+│      47 │ Ironic                                              │       6 │
+│      48 │ Not The Doctor                                      │       6 │
+│      49 │ Wake Up                                             │       6 │
+│      50 │ You Oughta Know (Alternate)                         │       6 │
+│      51 │ We Die Young                                        │       7 │
+│      52 │ Man In The Box                                      │       7 │
+│      53 │ Sea Of Sorrow                                       │       7 │
+│      54 │ Bleed The Freak                                     │       7 │
+│      55 │ I Can't Remember                                    │       7 │
+│      56 │ Love, Hate, Love                                    │       7 │
+│      57 │ It Ain't Like That                                  │       7 │
+│      58 │ Sunshine                                            │       7 │
+│      59 │ Put You Down                                        │       7 │
+│      60 │ Confusion                                           │       7 │
+│      61 │ I Know Somethin (Bout You)                          │       7 │
+│      62 │ Real Thing                                          │       7 │
+│      63 │ Desafinado                                          │       8 │
+│      64 │ Garota De Ipanema                                   │       8 │
+│      65 │ Samba De Uma Nota Só (One Note Samba)               │       8 │
+│      66 │ Por Causa De Você                                   │       8 │
+│      67 │ Ligia                                               │       8 │
+│      68 │ Fotografia                                          │       8 │
+│      69 │ Dindi (Dindi)                                       │       8 │
+│      70 │ Se Todos Fossem Iguais A Você (Instrumental)        │       8 │
+│      71 │ Falando De Amor                                     │       8 │
+│      72 │ Angela                                              │       8 │
+│      73 │ Corcovado (Quiet Nights Of Quiet Stars)             │       8 │
+│      74 │ Outra Vez                                           │       8 │
+│      75 │ O Boto (Bôto)                                       │       8 │
+│      76 │ Canta, Canta Mais                                   │       8 │
+│     391 │ Garota De Ipanema                                   │      34 │
+│     392 │ Tim Tim Por Tim Tim                                 │      34 │
+│     393 │ Tarde Em Itapoã                                     │      34 │
+│     394 │ Tanto Tempo                                         │      34 │
+│     395 │ Eu Vim Da Bahia - Live                              │      34 │
+│     396 │ Alô Alô Marciano                                    │      34 │
+│     397 │ Linha Do Horizonte                                  │      34 │
+│     398 │ Only A Dream In Rio                                 │      34 │
+│     399 │ Abrir A Porta                                       │      34 │
+│     400 │ Alice                                               │      34 │
+│     401 │ Momentos Que Marcam                                 │      34 │
+│     402 │ Um Jantar Pra Dois                                  │      34 │
+│     403 │ Bumbo Da Mangueira                                  │      34 │
+│     404 │ Mr Funk Samba                                       │      34 │
+│     405 │ Santo Antonio                                       │      34 │
+│     406 │ Por Você                                            │      34 │
+│     407 │ Só Tinha De Ser Com Você                            │      34 │
+│      77 │ Enter Sandman                                       │       9 │
+│      78 │ Master Of Puppets                                   │       9 │
+│      79 │ Harvester Of Sorrow                                 │       9 │
+│      80 │ The Unforgiven                                      │       9 │
+│      81 │ Sad But True                                        │       9 │
+│      82 │ Creeping Death                                      │       9 │
+│      83 │ Wherever I May Roam                                 │       9 │
+│      84 │ Welcome Home (Sanitarium)                           │       9 │
+│      85 │ Cochise                                             │      10 │
+│      86 │ Show Me How to Live                                 │      10 │
+│      87 │ Gasoline                                            │      10 │
+│      88 │ What You Are                                        │      10 │
+│      89 │ Like a Stone                                        │      10 │
+│      90 │ Set It Off                                          │      10 │
+│      91 │ Shadow on the Sun                                   │      10 │
+│      92 │ I am the Highway                                    │      10 │
+│      93 │ Exploder                                            │      10 │
+│      94 │ Hypnotize                                           │      10 │
+│      95 │ Bring'em Back Alive                                 │      10 │
+│      96 │ Light My Way                                        │      10 │
+│      97 │ Getaway Car                                         │      10 │
+│      98 │ The Last Remaining Light                            │      10 │
+│      99 │ Your Time Has Come                                  │      11 │
+│     100 │ Out Of Exile                                        │      11 │
+│     101 │ Be Yourself                                         │      11 │
+│     102 │ Doesn't Remind Me                                   │      11 │
+│     103 │ Drown Me Slowly                                     │      11 │
+│     104 │ Heaven's Dead                                       │      11 │
+│     105 │ The Worm                                            │      11 │
+│     106 │ Man Or Animal                                       │      11 │
+│     107 │ Yesterday To Tomorrow                               │      11 │
+│     108 │ Dandelion                                           │      11 │
+│     109 │ #1 Zero                                             │      11 │
+│     110 │ The Curse                                           │      11 │
+│    3389 │ Revelations                                         │     271 │
+│    3390 │ One and the Same                                    │     271 │
+│    3391 │ Sound of a Gun                                      │     271 │
+│    3392 │ Until We Fall                                       │     271 │
+│    3393 │ Original Fire                                       │     271 │
+│    3394 │ Broken City                                         │     271 │
+│    3395 │ Somedays                                            │     271 │
+│    3396 │ Shape of Things to Come                             │     271 │
+│    3397 │ Jewel of the Summertime                             │     271 │
+│    3398 │ Wide Awake                                          │     271 │
+│    3399 │ Nothing Left to Say But Goodbye                     │     271 │
+│    3400 │ Moth                                                │     271 │
+│    3401 │ Show Me How to Live (Live at the Quart Festival)    │     271 │
+│    3402 │ Band Members Discuss Tracks from "Revelations"      │     271 │
+│     111 │ Money                                               │      12 │
+│     112 │ Long Tall Sally                                     │      12 │
+│     113 │ Bad Boy                                             │      12 │
+│     114 │ Twist And Shout                                     │      12 │
+│     115 │ Please Mr. Postman                                  │      12 │
+│     116 │ C'Mon Everybody                                     │      12 │
+│     117 │ Rock 'N' Roll Music                                 │      12 │
+│     118 │ Slow Down                                           │      12 │
+│     119 │ Roadrunner                                          │      12 │
+│     120 │ Carol                                               │      12 │
+│     121 │ Good Golly Miss Molly                               │      12 │
+│     122 │ 20 Flight Rock                                      │      12 │
+│     123 │ Quadrant                                            │      13 │
+│     124 │ Snoopy's search-Red baron                           │      13 │
+│     125 │ Spanish moss-"A sound portrait"-Spanish moss        │      13 │
+│     126 │ Moon germs                                          │      13 │
+│     127 │ Stratus                                             │      13 │
+│     128 │ The pleasant pheasant                               │      13 │
+│     129 │ Solo-Panhandler                                     │      13 │
+│     130 │ Do what cha wanna                                   │      13 │
+│     131 │ Intro/ Low Down                                     │      14 │
+│     132 │ 13 Years Of Grief                                   │      14 │
+│     133 │ Stronger Than Death                                 │      14 │
+│     134 │ All For You                                         │      14 │
+│     135 │ Super Terrorizer                                    │      14 │
+│     136 │ Phoney Smile Fake Hellos                            │      14 │
+│     137 │ Lost My Better Half                                 │      14 │
+│     138 │ Bored To Tears                                      │      14 │
+│     139 │ A.N.D.R.O.T.A.Z.                                    │      14 │
+│     140 │ Born To Booze                                       │      14 │
+│     141 │ World Of Trouble                                    │      14 │
+│     142 │ No More Tears                                       │      14 │
+│     143 │ The Begining... At Last                             │      14 │
+│     144 │ Heart Of Gold                                       │      15 │
+│     145 │ Snowblind                                           │      15 │
+│     146 │ Like A Bird                                         │      15 │
+│     147 │ Blood In The Wall                                   │      15 │
+│     148 │ The Beginning...At Last                             │      15 │
+│     149 │ Black Sabbath                                       │      16 │
+│     150 │ The Wizard                                          │      16 │
+│     151 │ Behind The Wall Of Sleep                            │      16 │
+│     152 │ N.I.B.                                              │      16 │
+│     153 │ Evil Woman                                          │      16 │
+│     154 │ Sleeping Village                                    │      16 │
+│     155 │ Warning                                             │      16 │
+│     156 │ Wheels Of Confusion / The Straightener              │      17 │
+│     157 │ Tomorrow's Dream                                    │      17 │
+│     158 │ Changes                                             │      17 │
+│     159 │ FX                                                  │      17 │
+│     160 │ Supernaut                                           │      17 │
+│     161 │ Snowblind                                           │      17 │
+│     162 │ Cornucopia                                          │      17 │
+│     163 │ Laguna Sunrise                                      │      17 │
+│     164 │ St. Vitus Dance                                     │      17 │
+│     165 │ Under The Sun/Every Day Comes and Goes              │      17 │
+│     166 │ Smoked Pork                                         │      18 │
+│     167 │ Body Count's In The House                           │      18 │
+│     168 │ Now Sports                                          │      18 │
+│     169 │ Body Count                                          │      18 │
+│     170 │ A Statistic                                         │      18 │
+│     171 │ Bowels Of The Devil                                 │      18 │
+│     172 │ The Real Problem                                    │      18 │
+│     173 │ KKK Bitch                                           │      18 │
+│     174 │ D Note                                              │      18 │
+│     175 │ Voodoo                                              │      18 │
+│     176 │ The Winner Loses                                    │      18 │
+│     177 │ There Goes The Neighborhood                         │      18 │
+│     178 │ Oprah                                               │      18 │
+│     179 │ Evil Dick                                           │      18 │
+│     180 │ Body Count Anthem                                   │      18 │
+│     181 │ Momma's Gotta Die Tonight                           │      18 │
+│     182 │ Freedom Of Speech                                   │      18 │
+│     183 │ King In Crimson                                     │      19 │
+│     184 │ Chemical Wedding                                    │      19 │
+│     185 │ The Tower                                           │      19 │
+│     186 │ Killing Floor                                       │      19 │
+│     187 │ Book Of Thel                                        │      19 │
+│     188 │ Gates Of Urizen                                     │      19 │
+│     189 │ Jerusalem                                           │      19 │
+│     190 │ Trupets Of Jericho                                  │      19 │
+│     191 │ Machine Men                                         │      19 │
+│     192 │ The Alchemist                                       │      19 │
+│     193 │ Realword                                            │      19 │
+│     194 │ First Time I Met The Blues                          │      20 │
+│     195 │ Let Me Love You Baby                                │      20 │
+│     196 │ Stone Crazy                                         │      20 │
+│     197 │ Pretty Baby                                         │      20 │
+│     198 │ When My Left Eye Jumps                              │      20 │
+│     199 │ Leave My Girl Alone                                 │      20 │
+│     200 │ She Suits Me To A Tee                               │      20 │
+│     201 │ Keep It To Myself (Aka Keep It To Yourself)         │      20 │
+│     202 │ My Time After Awhile                                │      20 │
+│     203 │ Too Many Ways (Alternate)                           │      20 │
+│     204 │ Talkin' 'Bout Women Obviously                       │      20 │
+│     205 │ Jorge Da Capadócia                                  │      21 │
+│     206 │ Prenda Minha                                        │      21 │
+│     207 │ Meditação                                           │      21 │
+│     208 │ Terra                                               │      21 │
+│     209 │ Eclipse Oculto                                      │      21 │
+│     210 │ Texto "Verdade Tropical"                            │      21 │
+│     211 │ Bem Devagar                                         │      21 │
+│     212 │ Drão                                                │      21 │
+│     213 │ Saudosismo                                          │      21 │
+│     214 │ Carolina                                            │      21 │
+│     215 │ Sozinho                                             │      21 │
+│     216 │ Esse Cara                                           │      21 │
+│     217 │ Mel                                                 │      21 │
+│     218 │ Linha Do Equador                                    │      21 │
+│     219 │ Odara                                               │      21 │
+│     220 │ A Luz De Tieta                                      │      21 │
+│     221 │ Atrás Da Verd-E-Rosa Só Não Vai Quem Já Morreu      │      21 │
+│     222 │ Vida Boa                                            │      21 │
+│     223 │ Sozinho (Hitmakers Classic Mix)                     │      22 │
+│     224 │ Sozinho (Hitmakers Classic Radio Edit)              │      22 │
+│     225 │ Sozinho (Caêdrum 'n' Bass)                          │      22 │
+│     226 │ Carolina                                            │      23 │
+│     227 │ Essa Moça Ta Diferente                              │      23 │
+│     228 │ Vai Passar                                          │      23 │
+│     229 │ Samba De Orly                                       │      23 │
+│     230 │ Bye, Bye Brasil                                     │      23 │
+│     231 │ Atras Da Porta                                      │      23 │
+│     232 │ Tatuagem                                            │      23 │
+│     233 │ O Que Será (À Flor Da Terra)                        │      23 │
+│     234 │ Morena De Angola                                    │      23 │
+│     235 │ Apesar De Você                                      │      23 │
+│     236 │ A Banda                                             │      23 │
+│     237 │ Minha Historia                                      │      23 │
+│     238 │ Com Açúcar E Com Afeto                              │      23 │
+│     239 │ Brejo Da Cruz                                       │      23 │
+│     240 │ Meu Caro Amigo                                      │      23 │
+│     241 │ Geni E O Zepelim                                    │      23 │
+│     242 │ Trocando Em Miúdos                                  │      23 │
+│     243 │ Vai Trabalhar Vagabundo                             │      23 │
+│     244 │ Gota D'água                                         │      23 │
+│     245 │ Construção / Deus Lhe Pague                         │      23 │
+│     515 │ Meia-Lua Inteira                                    │      23 │
+│     516 │ Voce e Linda                                        │      23 │
+│     517 │ Um Indio                                            │      23 │
+│     518 │ Podres Poderes                                      │      23 │
+│     519 │ Voce Nao Entende Nada - Cotidiano                   │      23 │
+│     520 │ O Estrangeiro                                       │      23 │
+│     521 │ Menino Do Rio                                       │      23 │
+│     522 │ Qualquer Coisa                                      │      23 │
+│     523 │ Sampa                                               │      23 │
+│     524 │ Queixa                                              │      23 │
+│     525 │ O Leaozinho                                         │      23 │
+│     526 │ Fora Da Ordem                                       │      23 │
+│     527 │ Terra                                               │      23 │
+│     528 │ Alegria, Alegria                                    │      23 │
+│     246 │ Mateus Enter                                        │      24 │
+│     247 │ O Cidadão Do Mundo                                  │      24 │
+│     248 │ Etnia                                               │      24 │
+│     249 │ Quilombo Groove [Instrumental]                      │      24 │
+│     250 │ Macô                                                │      24 │
+│     251 │ Um Passeio No Mundo Livre                           │      24 │
+│     252 │ Samba Do Lado                                       │      24 │
+│     253 │ Maracatu Atômico                                    │      24 │
+│     254 │ O Encontro De Isaac Asimov Com Santos Dumont No Céu │      24 │
+│     255 │ Corpo De Lama                                       │      24 │
+│     256 │ Sobremesa                                           │      24 │
+│     257 │ Manguetown                                          │      24 │
+│     258 │ Um Satélite Na Cabeça                               │      24 │
+│     259 │ Baião Ambiental [Instrumental]                      │      24 │
+│     260 │ Sangue De Bairro                                    │      24 │
+│     261 │ Enquanto O Mundo Explode                            │      24 │
+│     262 │ Interlude Zumbi                                     │      24 │
+│     263 │ Criança De Domingo                                  │      24 │
+│     264 │ Amor De Muito                                       │      24 │
+│     265 │ Samidarish [Instrumental]                           │      24 │
+│     266 │ Maracatu Atômico [Atomic Version]                   │      24 │
+│     267 │ Maracatu Atômico [Ragga Mix]                        │      24 │
+│     268 │ Maracatu Atômico [Trip Hop]                         │      24 │
+│     269 │ Banditismo Por Uma Questa                           │      25 │
+│     270 │ Banditismo Por Uma Questa                           │      25 │
+│     271 │ Rios Pontes & Overdrives                            │      25 │
+│     272 │ Cidade                                              │      25 │
+│     273 │ Praiera                                             │      25 │
+│     274 │ Samba Makossa                                       │      25 │
+│     275 │ Da Lama Ao Caos                                     │      25 │
+│     276 │ Maracatu De Tiro Certeiro                           │      25 │
+│     277 │ Salustiano Song                                     │      25 │
+│     278 │ Antene Se                                           │      25 │
+│     279 │ Risoflora                                           │      25 │
+│     280 │ Lixo Do Mangue                                      │      25 │
+│     281 │ Computadores Fazem Arte                             │      25 │
+│     282 │ Girassol                                            │      26 │
+│     283 │ A Sombra Da Maldade                                 │      26 │
+│     284 │ Johnny B. Goode                                     │      26 │
+│     285 │ Soldado Da Paz                                      │      26 │
+│     286 │ Firmamento                                          │      26 │
+│     287 │ Extra                                               │      26 │
+│     288 │ O Erê                                               │      26 │
+│     289 │ Podes Crer                                          │      26 │
+│     290 │ A Estrada                                           │      26 │
+│     291 │ Berlim                                              │      26 │
+│     292 │ Já Foi                                              │      26 │
+│     293 │ Onde Você Mora?                                     │      26 │
+│     294 │ Pensamento                                          │      26 │
+│     295 │ Conciliação                                         │      26 │
+│     296 │ Realidade Virtual                                   │      26 │
+│     297 │ Mensagem                                            │      26 │
+│     298 │ A Cor Do Sol                                        │      26 │
+│     299 │ Onde Você Mora?                                     │      27 │
+│     300 │ O Erê                                               │      27 │
+│     301 │ A Sombra Da Maldade                                 │      27 │
+│     302 │ A Estrada                                           │      27 │
+│     303 │ Falar A Verdade                                     │      27 │
+│     304 │ Firmamento                                          │      27 │
+│     305 │ Pensamento                                          │      27 │
+│     306 │ Realidade Virtual                                   │      27 │
+│     307 │ Doutor                                              │      27 │
+│     308 │ Na Frente Da TV                                     │      27 │
+│     309 │ Downtown                                            │      27 │
+│     310 │ Sábado A Noite                                      │      27 │
+│     311 │ A Cor Do Sol                                        │      27 │
+│     312 │ Eu Também Quero Beijar                              │      27 │
+│     313 │ Noite Do Prazer                                     │      28 │
+│     314 │ À Francesa                                          │      28 │
+│     315 │ Cada Um Cada Um (A Namoradeira)                     │      28 │
+│     316 │ Linha Do Equador                                    │      28 │
+│     317 │ Amor Demais                                         │      28 │
+│     318 │ Férias                                              │      28 │
+│     319 │ Gostava Tanto De Você                               │      28 │
+│     320 │ Flor Do Futuro                                      │      28 │
+│     321 │ Felicidade Urgente                                  │      28 │
+│     322 │ Livre Pra Viver                                     │      28 │
+│     323 │ Dig-Dig, Lambe-Lambe (Ao Vivo)                      │      29 │
+│     324 │ Pererê                                              │      29 │
+│     325 │ TriboTchan                                          │      29 │
+│     326 │ Tapa Aqui, Descobre Ali                             │      29 │
+│     327 │ Daniela                                             │      29 │
+│     328 │ Bate Lata                                           │      29 │
+│     329 │ Garotas do Brasil                                   │      29 │
+│     330 │ Levada do Amor (Ailoviu)                            │      29 │
+│     331 │ Lavadeira                                           │      29 │
+│     332 │ Reboladeira                                         │      29 │
+│     333 │ É que Nessa Encarnação Eu Nasci Manga               │      29 │
+│     334 │ Reggae Tchan                                        │      29 │
+│     335 │ My Love                                             │      29 │
+│     336 │ Latinha de Cerveja                                  │      29 │
+│     360 │ Vai-Vai 2001                                        │      32 │
+│     361 │ X-9 2001                                            │      32 │
+│     362 │ Gavioes 2001                                        │      32 │
+│     363 │ Nene 2001                                           │      32 │
+│     364 │ Rosas De Ouro 2001                                  │      32 │
+│     365 │ Mocidade Alegre 2001                                │      32 │
+│     366 │ Camisa Verde 2001                                   │      32 │
+│     367 │ Leandro De Itaquera 2001                            │      32 │
+│     368 │ Tucuruvi 2001                                       │      32 │
+│     369 │ Aguia De Ouro 2001                                  │      32 │
+│     370 │ Ipiranga 2001                                       │      32 │
+│     371 │ Morro Da Casa Verde 2001                            │      32 │
+│     372 │ Perola Negra 2001                                   │      32 │
+│     373 │ Sao Lucas 2001                                      │      32 │
+│     556 │ Imperatriz                                          │      45 │
+│     557 │ Beija-Flor                                          │      45 │
+│     558 │ Viradouro                                           │      45 │
+│     559 │ Mocidade                                            │      45 │
+│     560 │ Unidos Da Tijuca                                    │      45 │
+│     561 │ Salgueiro                                           │      45 │
+│     562 │ Mangueira                                           │      45 │
+│     563 │ União Da Ilha                                       │      45 │
+│     564 │ Grande Rio                                          │      45 │
+│     565 │ Portela                                             │      45 │
+│     566 │ Caprichosos                                         │      45 │
+│     567 │ Tradição                                            │      45 │
+│     568 │ Império Serrano                                     │      45 │
+│     569 │ Tuiuti                                              │      45 │
+│     661 │ Linha de Passe (João Bosco)                         │      53 │
+│     662 │ Pela Luz dos Olhos Teus (Miúcha e Tom Jobim)        │      53 │
+│     663 │ Chão de Giz (Elba Ramalho)                          │      53 │
+│     664 │ Marina (Dorival Caymmi)                             │      53 │
+│     665 │ Aquarela (Toquinho)                                 │      53 │
+│     666 │ Coração do Agreste (Fafá de Belém)                  │      53 │
+│     667 │ Dona (Roupa Nova)                                   │      53 │
+│     668 │ Começaria Tudo Outra Vez (Maria Creuza)             │      53 │
+│     669 │ Caçador de Mim (Sá & Guarabyra)                     │      53 │
+│     670 │ Romaria (Renato Teixeira)                           │      53 │
+│     671 │ As Rosas Não Falam (Beth Carvalho)                  │      53 │
+│     672 │ Wave (Os Cariocas)                                  │      53 │
+│     673 │ Garota de Ipanema (Dick Farney)                     │      53 │
+│     674 │ Preciso Apender a Viver Só (Maysa)                  │      53 │
+│     337 │ You Shook Me                                        │      30 │
+│     338 │ I Can't Quit You Baby                               │      30 │
+│     339 │ Communication Breakdown                             │      30 │
+│     340 │ Dazed and Confused                                  │      30 │
+│     341 │ The Girl I Love She Got Long Black Wavy Hair        │      30 │
+│     342 │ What is and Should Never Be                         │      30 │
+│     343 │ Communication Breakdown(2)                          │      30 │
+│     344 │ Travelling Riverside Blues                          │      30 │
+│     345 │ Whole Lotta Love                                    │      30 │
+│     346 │ Somethin' Else                                      │      30 │
+│     347 │ Communication Breakdown(3)                          │      30 │
+│     348 │ I Can't Quit You Baby(2)                            │      30 │
+│     349 │ You Shook Me(2)                                     │      30 │
+│     350 │ How Many More Times                                 │      30 │
+│     550 │ Custard Pie                                         │      44 │
+│     551 │ The Rover                                           │      44 │
+│     552 │ In My Time Of Dying                                 │      44 │
+│     553 │ Houses Of The Holy                                  │      44 │
+│     554 │ Trampled Under Foot                                 │      44 │
+│     555 │ Kashmir                                             │      44 │
+│    1577 │ Immigrant Song                                      │     127 │
+│    1578 │ Heartbreaker                                        │     127 │
+│    1579 │ Since I've Been Loving You                          │     127 │
+│    1580 │ Black Dog                                           │     127 │
+│    1581 │ Dazed And Confused                                  │     127 │
+│    1582 │ Stairway To Heaven                                  │     127 │
+│    1583 │ Going To California                                 │     127 │
+│    1584 │ That's The Way                                      │     127 │
+│    1585 │ Whole Lotta Love (Medley)                           │     127 │
+│    1586 │ Thank You                                           │     127 │
+│    1587 │ We're Gonna Groove                                  │     128 │
+│    1588 │ Poor Tom                                            │     128 │
+│    1589 │ I Can't Quit You Baby                               │     128 │
+│    1590 │ Walter's Walk                                       │     128 │
+│    1591 │ Ozone Baby                                          │     128 │
+│    1592 │ Darlene                                             │     128 │
+│    1593 │ Bonzo's Montreux                                    │     128 │
+│    1594 │ Wearing And Tearing                                 │     128 │
+│    1595 │ The Song Remains The Same                           │     129 │
+│    1596 │ The Rain Song                                       │     129 │
+│    1597 │ Over The Hills And Far Away                         │     129 │
+│    1598 │ The Crunge                                          │     129 │
+│    1599 │ Dancing Days                                        │     129 │
+│    1600 │ D'Yer Mak'er                                        │     129 │
+│    1601 │ No Quarter                                          │     129 │
+│    1602 │ The Ocean                                           │     129 │
+│    1603 │ In The Evening                                      │     130 │
+│    1604 │ South Bound Saurez                                  │     130 │
+│    1605 │ Fool In The Rain                                    │     130 │
+│    1606 │ Hot Dog                                             │     130 │
+│    1607 │ Carouselambra                                       │     130 │
+│    1608 │ All My Love                                         │     130 │
+│    1609 │ I'm Gonna Crawl                                     │     130 │
+│    1610 │ Black Dog                                           │     131 │
+│    1611 │ Rock & Roll                                         │     131 │
+│    1612 │ The Battle Of Evermore                              │     131 │
+│    1613 │ Stairway To Heaven                                  │     131 │
+│    1614 │ Misty Mountain Hop                                  │     131 │
+│    1615 │ Four Sticks                                         │     131 │
+│    1616 │ Going To California                                 │     131 │
+│    1617 │ When The Levee Breaks                               │     131 │
+│    1618 │ Good Times Bad Times                                │     132 │
+│    1619 │ Babe I'm Gonna Leave You                            │     132 │
+│    1620 │ You Shook Me                                        │     132 │
+│    1621 │ Dazed and Confused                                  │     132 │
+│    1622 │ Your Time Is Gonna Come                             │     132 │
+│    1623 │ Black Mountain Side                                 │     132 │
+│    1624 │ Communication Breakdown                             │     132 │
+│    1625 │ I Can't Quit You Baby                               │     132 │
+│    1626 │ How Many More Times                                 │     132 │
+│    1627 │ Whole Lotta Love                                    │     133 │
+│    1628 │ What Is And What Should Never Be                    │     133 │
+│    1629 │ The Lemon Song                                      │     133 │
+│    1630 │ Thank You                                           │     133 │
+│    1631 │ Heartbreaker                                        │     133 │
+│    1632 │ Living Loving Maid (She's Just A Woman)             │     133 │
+│    1633 │ Ramble On                                           │     133 │
+╰─────────┴─────────────────────────────────────────────────────┴─────────╯
